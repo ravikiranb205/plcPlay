@@ -43,7 +43,7 @@
       "tip": "Hold one dumbbell at your chest and squat \u2014 friendlier on the back while you learn depth.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-bb-squat.gif"
+    "image": "./images/gifs/barbell-squat.gif"
   },
   {
     "name": "Bulgarian Split Squat",
@@ -87,7 +87,7 @@
       "tip": "Both feet on the floor in a split stance \u2014 same pattern without the balance demand.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-bulgarian.gif"
+    "image": "./images/gifs/one-leg-barbell-squat.gif"
   },
   {
     "name": "Dumbbell Lunges",
@@ -132,7 +132,7 @@
       "tip": "Drop the dumbbells and master the pattern first.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-db-lunge.gif"
+    "image": "./images/gifs/dumbbell-lunges.gif"
   },
   {
     "name": "Barbell Hip Thrust",
@@ -176,7 +176,7 @@
       "tip": "Same hip drive from the floor, no bench or bar needed.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-hip-thrust.gif"
+    "image": "./images/gifs/barbell-hip-thrust.gif"
   },
   {
     "name": "Seated Leg Curl",
@@ -216,7 +216,7 @@
       "tip": "Same hamstring curl lying face down.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-seated-curl.gif"
+    "image": "./images/gifs/seated-leg-curl.gif"
   },
   {
     "name": "Goblet Squat",
@@ -262,7 +262,7 @@
       "tip": "No weight \u2014 perfect your depth and posture.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-goblet.gif"
+    "image": "./images/gifs/goblet-squat.gif"
   },
   {
     "name": "Seated Calf Raise",
@@ -302,7 +302,7 @@
       "tip": "Standing version hits the upper calf more.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-seated-calf.gif"
+    "image": "./images/gifs/seated-calf-raise.gif"
   },
   {
     "name": "Cable Crossover",
@@ -344,7 +344,7 @@
       "tip": "Same squeeze lying on a bench with dumbbells.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-crossover.gif"
+    "image": "./images/gifs/cable-crossover.gif"
   },
   {
     "name": "Dumbbell Flyes",
@@ -384,7 +384,7 @@
       "tip": "Machine version locks the path \u2014 great for a controlled squeeze.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-db-flyes.gif"
+    "image": "./images/gifs/dumbbell-flyes.gif"
   },
   {
     "name": "Pec Deck Fly",
@@ -424,7 +424,7 @@
       "tip": "Free-weight version on a flat bench.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-pec-deck.gif"
+    "image": "./images/gifs/butterfly.gif"
   },
   {
     "name": "Barbell Row",
@@ -469,7 +469,7 @@
       "tip": "Brace on a bench and row one side at a time.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-bb-row.gif"
+    "image": "./images/gifs/bent-over-barbell-row.gif"
   },
   {
     "name": "One-Arm Dumbbell Row",
@@ -514,7 +514,7 @@
       "tip": "Cable version with chest supported posture.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-1arm-row.gif"
+    "image": "./images/gifs/one-arm-db-row.gif"
   },
   {
     "name": "Straight-Arm Pulldown",
@@ -554,7 +554,7 @@
       "tip": "Classic pulldown if the straight-arm feels awkward.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-straightarm.gif"
+    "image": "./images/gifs/straight-arm-pulldown.gif"
   },
   {
     "name": "Pull-Ups",
@@ -598,7 +598,7 @@
       "tip": "Same movement with adjustable load \u2014 build up to pull-ups.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-pullups.gif"
+    "image": "./images/gifs/pullups.gif"
   },
   {
     "name": "V-Bar Pulldown",
@@ -643,7 +643,7 @@
       "tip": "Wide-grip version emphasizes the outer lats.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-vbar.gif"
+    "image": "./images/gifs/v-bar-pulldown.gif"
   },
   {
     "name": "Front Dumbbell Raise",
@@ -683,7 +683,7 @@
       "tip": "Hold a single plate with both hands instead.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-front-raise.gif"
+    "image": "./images/gifs/front-db-raise.gif"
   },
   {
     "name": "Upright Row",
@@ -726,7 +726,7 @@
       "tip": "Dumbbells let the wrists find a comfortable path.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-upright-row.gif"
+    "image": "./images/gifs/upright-barbell-row.gif"
   },
   {
     "name": "Reverse Flyes",
@@ -767,7 +767,7 @@
       "tip": "Cable version \u2014 pull rope to your face, elbows high.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-reverse-flyes.gif"
+    "image": "./images/gifs/reverse-flyes.gif"
   },
   {
     "name": "Rear Delt Raise",
@@ -808,7 +808,7 @@
       "tip": "Standing bent-over version of the same move.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-rear-delt.gif"
+    "image": "./images/gifs/seated-rear-delt-raise.gif"
   },
   {
     "name": "Concentration Curl",
@@ -850,7 +850,7 @@
       "tip": "Standing curls if no bench is free.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-conc-curl.gif"
+    "image": "./images/gifs/concentration-curl.gif"
   },
   {
     "name": "Preacher Curl",
@@ -890,7 +890,7 @@
       "tip": "Incline bench stretches the biceps the same way.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-preacher.gif"
+    "image": "./images/gifs/preacher-curl.gif"
   },
   {
     "name": "Incline Dumbbell Curl",
@@ -930,7 +930,7 @@
       "tip": "Standing version \u2014 keep the elbows pinned.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-incline-curl.gif"
+    "image": "./images/gifs/incline-db-curl.gif"
   },
   {
     "name": "Skullcrusher",
@@ -970,7 +970,7 @@
       "tip": "Seated overhead version, one dumbbell, both hands.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-skullcrusher.gif"
+    "image": "./images/gifs/ez-bar-skullcrusher.gif"
   },
   {
     "name": "Triceps Dips",
@@ -1014,7 +1014,7 @@
       "tip": "Feet on the floor, hands on a bench \u2014 easier angle.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-dips.gif"
+    "image": "./images/gifs/dips-triceps.gif"
   },
   {
     "name": "Overhead Rope Extension",
@@ -1054,7 +1054,7 @@
       "tip": "Lying EZ-bar version on a bench.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-oh-rope.gif"
+    "image": "./images/gifs/cable-rope-oh-ext.gif"
   },
   {
     "name": "Russian Twist",
@@ -1096,7 +1096,7 @@
       "tip": "Anti-rotation instead of rotation \u2014 still core gold.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-russian.gif"
+    "image": "./images/gifs/russian-twist.gif"
   },
   {
     "name": "Hanging Leg Raise",
@@ -1136,7 +1136,7 @@
       "tip": "Lying version on a bench or the floor.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-hanging-raise.gif"
+    "image": "./images/gifs/hanging-leg-raise.gif"
   },
   {
     "name": "Barbell Bench Press",
@@ -1180,7 +1180,7 @@
       "tip": "Dumbbells allow a more natural pressing path.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-bench.gif"
+    "image": "./images/gifs/barbell-bench.gif"
   },
   {
     "name": "Barbell Shoulder Press",
@@ -1224,7 +1224,7 @@
       "tip": "Seated dumbbells if the bar path feels awkward.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-bb-shoulder.gif"
+    "image": "./images/gifs/barbell-shoulder-press.gif"
   },
   {
     "name": "Cable Lateral Raise",
@@ -1267,7 +1267,7 @@
       "tip": "Dumbbell version standing.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-cable-lateral.gif"
+    "image": "./images/gifs/cable-seated-lateral.gif"
   },
   {
     "name": "Reverse-Grip Pushdown",
@@ -1307,6 +1307,6 @@
       "tip": "Standard overhand grip version.",
       "emoji": "\ud83c\udfcb\ufe0f"
     },
-    "image": "./images/gifs/pool-rev-pushdown.gif"
+    "image": "./images/gifs/reverse-grip-pushdown.gif"
   }
 ]

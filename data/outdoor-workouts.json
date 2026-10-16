@@ -63,7 +63,7 @@
           "tip": "Any comfortable pace counts. Just get moving and let the body warm up.",
           "emoji": "\ud83d\udeb6"
         },
-        "image": "./images/scene-walk.jpg"
+        "image": "./images/ill-walk.jpg"
       },
       {
         "id": 2,
@@ -102,7 +102,7 @@
           "tip": "Drop the pace slightly but keep the arm drive and tall posture.",
           "emoji": "\ud83d\udca8"
         },
-        "image": "./images/scene-walk.jpg"
+        "image": "./images/ill-walk.jpg"
       },
       {
         "id": 3,
@@ -148,7 +148,7 @@
           "tip": "Skip the surges and hold one strong steady pace instead.",
           "emoji": "\u26a1"
         },
-        "image": "./images/scene-walk.jpg"
+        "image": "./images/ill-walk.jpg"
       },
       {
         "id": 4,
@@ -187,7 +187,7 @@
           "tip": "No hill around? Any staircase works \u2014 same rules: short steps, push through heels.",
           "emoji": "\u26f0\ufe0f"
         },
-        "image": "./images/scene-walk.jpg"
+        "image": "./images/ill-walk.jpg"
       },
       {
         "id": 5,
@@ -216,7 +216,7 @@
           "tip": "Even a short taper beats stopping cold \u2014 it helps the heart rate come down smoothly.",
           "emoji": "\ud83c\udf05"
         },
-        "image": "./images/scene-walk.jpg"
+        "image": "./images/ill-walk.jpg"
       }
     ]
   },
@@ -287,7 +287,7 @@
           "tip": "Alternate jogging and walking to ease in gently.",
           "emoji": "\ud83d\udc22"
         },
-        "image": "./images/gifs/real-jog.gif"
+        "image": "./images/gifs/trail-running.gif"
       },
       {
         "id": 2,
@@ -327,7 +327,7 @@
           "tip": "Same total time, gentler on the body. The walk breaks are strategy, not failure.",
           "emoji": "\ud83c\udfc3"
         },
-        "image": "./images/gifs/real-jog.gif"
+        "image": "./images/gifs/trail-running.gif"
       },
       {
         "id": 3,
@@ -377,7 +377,7 @@
           "tip": "Quick heels to glutes on the spot \u2014 trains the same fast turnover.",
           "emoji": "\ud83d\udca8"
         },
-        "image": "./images/gifs/real-buttkicks.gif"
+        "image": "./images/gifs/trail-running.gif"
       },
       {
         "id": 4,
@@ -406,7 +406,7 @@
           "tip": "Skip the jog and just walk it out.",
           "emoji": "\ud83c\udf05"
         },
-        "image": "./images/scene-run.jpg"
+        "image": "./images/ill-walk.jpg"
       }
     ]
   },
@@ -475,7 +475,7 @@
           "tip": "Just ride comfortably while your legs wake up.",
           "emoji": "\ud83d\udeb4"
         },
-        "image": "./images/scene-bike.jpg"
+        "image": "./images/ill-bike.jpg"
       },
       {
         "id": 2,
@@ -514,7 +514,7 @@
           "tip": "Back the effort down to 'all-day pace' and enjoy the ride.",
           "emoji": "\ud83d\udd25"
         },
-        "image": "./images/scene-bike.jpg"
+        "image": "./images/ill-bike.jpg"
       },
       {
         "id": 3,
@@ -560,7 +560,7 @@
           "tip": "No hills? A headwind stretch in a bigger gear works exactly the same muscles.",
           "emoji": "\u26f0\ufe0f"
         },
-        "image": "./images/scene-bike.jpg"
+        "image": "./images/ill-bike.jpg"
       },
       {
         "id": 4,
@@ -589,7 +589,7 @@
           "tip": "Soft pedal home. You earned it.",
           "emoji": "\ud83c\udf05"
         },
-        "image": "./images/scene-bike.jpg"
+        "image": "./images/ill-bike.jpg"
       }
     ]
   },
@@ -671,7 +671,7 @@
           "tip": "Sprint mechanics on the spot \u2014 drive the knees, pump the arms.",
           "emoji": "\ud83d\udcc8"
         },
-        "image": "./images/gifs/real-highknees.gif"
+        "image": "./images/gifs/trail-running.gif"
       },
       {
         "id": 2,
@@ -736,7 +736,7 @@
           "tip": "Safer on the hamstrings \u2014 the hill limits overstriding while building the same power.",
           "emoji": "\u26a1"
         },
-        "image": "./images/scene-sprint.jpg"
+        "image": "./images/ill-sprint.jpg"
       },
       {
         "id": 3,
@@ -805,7 +805,7 @@
           "tip": "Walk it out and shake the legs loose.",
           "emoji": "\ud83c\udf05"
         },
-        "image": "./images/scene-sprint.jpg"
+        "image": "./images/gifs/trail-running.gif"
       }
     ]
   },

@@ -1,4 +1,4 @@
-const CACHE = 'fitwin-v22';
+const CACHE = 'fitwin-v23';
 
 const ASSETS = [
   './',

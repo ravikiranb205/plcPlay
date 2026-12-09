@@ -11,10 +11,12 @@ import struct
 import zlib
 from pathlib import Path
 
-BG = (15, 15, 15)         # #0f0f0f
-SURFACE = (26, 26, 26)    # #1a1a1a
+BG = (5, 8, 12)
+SURFACE = (6, 22, 30)
+CYAN = (0, 229, 255)
+CYAN_DIM = (0, 70, 88)
 GOLD = (232, 192, 64)     # #e8c040
-GOLD_LT = (244, 214, 112)
+GOLD_LT = (255, 220, 120)
 
 OUT = Path(__file__).resolve().parent
 
@@ -64,15 +66,24 @@ def rounded_rect_dist(x, y, x0, y0, x1, y1, r):
     return outside + inside - r
 
 
+def grid_hit(v):
+    phase = ((v + 1) * 0.5) * 7
+    return abs(phase - round(phase)) < 0.04
+
+
 def color_at(nx, ny, scale, aa):
     x = nx / scale
     y = ny / scale
     r = (x * x + y * y) ** 0.5
     aa_s = aa / scale
     col = BG
+    if grid_hit(nx) or grid_hit(ny):
+        col = lerp(col, CYAN_DIM, 0.85)
     col = lerp(col, SURFACE, cover(r - 0.70, aa_s))
+    glow = max(0.0, 1.0 - abs(r - 0.72) / 0.09)
+    col = lerp(col, CYAN, glow * 0.35)
     ring = min(cover(r - 0.755, aa_s), cover(0.685 - r, aa_s))
-    col = lerp(col, GOLD, ring)
+    col = lerp(col, CYAN, ring)
 
     def plate(x0, x1, y0, y1):
         return cover(rounded_rect_dist(x, y, x0, y0, x1, y1, 0.04), aa_s)

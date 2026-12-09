@@ -11,7 +11,7 @@
    - Only caches named fitwin-* are deleted. GitHub Pages shares an origin
      across project sites, so other apps' caches are left alone.
 */
-const CACHE = 'fitwin-v23';
+const CACHE = 'fitwin-v24';
 
 const SHELL = [
   './',
@@ -40,7 +40,7 @@ const SHELL = [
   './images/tile-outdoor.jpg'
 ];
 
-const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap';
+const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap';
 
 const IMAGES = [
   './images/gifs/9090-hip.gif',

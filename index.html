@@ -4,14 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f0f">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="FitWin">
 <meta name="description" content="FitWin — your personal workout tracker with nutrition guidance. Offline, installable.">
 <title>FitWin</title>
 <link rel="manifest" href="./manifest.json">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
-<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" sizes="180x180">
+<link rel="icon" href="./icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="./icons/icon-192.png" type="image/png" sizes="192x192">
 <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
@@ -286,11 +289,11 @@
 <!-- ═══════════════════════════════════════════════════ -->
 <div class="install-prompt hidden" id="installPrompt">
   <div class="install-text">
-    <strong>Add to Home Screen</strong>
-    Install for full-screen offline access.
+    <strong id="installTitle">Add to Home Screen</strong>
+    <span id="installBody">Install for full-screen offline access.</span>
   </div>
-  <button class="install-yes" id="installYes">Install</button>
-  <button class="install-dismiss" id="installDismiss">✕</button>
+  <button class="install-yes" id="installYes" type="button">Install</button>
+  <button class="install-dismiss" id="installDismiss" type="button" aria-label="Dismiss">✕</button>
 </div>
 
 <script type="module" src="./js/app.js"></script>

@@ -150,7 +150,11 @@ export function showView(name) {
     b.classList.toggle('active', b.dataset.view === name);
   });
 
-  if (name === 'home')    renderHome();
+  if (name === 'home') {
+    renderHome();
+    showIosInstallHint();
+    showAndroidInstallPrompt();
+  }
   if (name === 'history') renderHistory();
   if (name === 'profile') renderProfileView();
 }
@@ -530,32 +534,121 @@ function setupNav() {
 }
 
 // ── PWA INSTALL ───────────────────────────────────────────────────────────
+// Dismissing the iPhone hint is stored separately from workout data.
+const INSTALL_HINT_KEY = 'fitwin_a2hs_dismissed';
+
+function isRunningStandalone() {
+  return window.matchMedia('(display-mode: standalone)').matches
+    || window.matchMedia('(display-mode: fullscreen)').matches
+    || window.navigator.standalone === true;
+}
+
+function isIosSafari() {
+  const ua = navigator.userAgent || '';
+  const appleTouch = /iPhone|iPad|iPod/.test(ua)
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const safari = /Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|Chrome/i.test(ua);
+  return appleTouch && safari;
+}
+
+let installPromptDismissed = false;
+
+function mountInstallCard() {
+  const prompt = document.getElementById('installPrompt');
+  const home = document.getElementById('viewHome');
+  if (!prompt || !home?.classList.contains('active')) return null;
+  const header = home.querySelector('.home-header');
+  if (header) header.after(prompt);
+  else home.prepend(prompt);
+  prompt.classList.add('in-flow');
+  return prompt;
+}
+
+function showIosInstallHint() {
+  if (!isIosSafari() || isRunningStandalone()) return;
+  try {
+    if (localStorage.getItem(INSTALL_HINT_KEY) === '1') return;
+  } catch { /* storage unavailable */ }
+  const prompt = mountInstallCard();
+  if (!prompt) return;
+  prompt.classList.add('ios-hint');
+  const title = document.getElementById('installTitle');
+  const body = document.getElementById('installBody');
+  if (title) title.textContent = 'Add FitWin to your Home Screen';
+  if (body) body.textContent = 'Tap the Share button, then Add to Home Screen.';
+  prompt.classList.remove('hidden');
+}
+
+function showAndroidInstallPrompt() {
+  if (!deferredInstallPrompt || isRunningStandalone() || isIosSafari() || installPromptDismissed) return;
+  const prompt = mountInstallCard();
+  if (!prompt) return;
+  prompt.classList.remove('ios-hint');
+  const title = document.getElementById('installTitle');
+  const body = document.getElementById('installBody');
+  if (title) title.textContent = 'Add to Home Screen';
+  if (body) body.textContent = 'Install for full-screen offline access.';
+  prompt.classList.remove('hidden');
+}
+
 function setupInstallPrompt() {
   window.addEventListener('beforeinstallprompt', e => {
+    if (isRunningStandalone()) return;
     e.preventDefault();
     deferredInstallPrompt = e;
-    document.getElementById('installPrompt')?.classList.remove('hidden');
+    // iPhone Safari has no install event. A Chrome build that still
+    // reports an iPhone user agent keeps the share-sheet instructions.
+    showAndroidInstallPrompt();
+  });
+
+  window.addEventListener('appinstalled', () => {
+    deferredInstallPrompt = null;
+    document.getElementById('installPrompt')?.classList.add('hidden');
   });
 
   document.getElementById('installYes')?.addEventListener('click', async () => {
     if (!deferredInstallPrompt) return;
     deferredInstallPrompt.prompt();
-    await deferredInstallPrompt.userChoice;
+    try { await deferredInstallPrompt.userChoice; } catch { /* dismissed */ }
     deferredInstallPrompt = null;
     document.getElementById('installPrompt')?.classList.add('hidden');
   });
 
   document.getElementById('installDismiss')?.addEventListener('click', () => {
-    document.getElementById('installPrompt')?.classList.add('hidden');
+    const prompt = document.getElementById('installPrompt');
+    installPromptDismissed = true;
+    if (prompt?.classList.contains('ios-hint')) {
+      try { localStorage.setItem(INSTALL_HINT_KEY, '1'); } catch { /* ignore */ }
+    }
+    prompt?.classList.add('hidden');
   });
+
+  showIosInstallHint();
 }
 
 // ── SERVICE WORKER ────────────────────────────────────────────────────────
 function registerSW() {
   if (!('serviceWorker' in navigator)) return;
 
-  navigator.serviceWorker.register('./sw.js')
-    .then(reg => reg.update().catch(() => {}))
+  // Scope is the directory of this page, so GitHub Pages /plcPlay/ and a
+  // local /plcPlay/ server both stay inside the installed app.
+  const askWarm = reg => {
+    const worker = reg.active || navigator.serviceWorker.controller;
+    worker?.postMessage({ type: 'fitwin-warm' });
+  };
+
+  navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' })
+    .then(reg => {
+      reg.update().catch(() => {});
+      if (reg.active) askWarm(reg);
+      else navigator.serviceWorker.ready.then(askWarm).catch(() => {});
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+          reg.update().catch(() => {});
+          askWarm(reg);
+        }
+      });
+    })
     .catch(() => {});
 
   // When a new service worker takes control, reload once so the

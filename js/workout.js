@@ -1,5 +1,6 @@
 import { startTimer, stopTimer } from './timer.js';
 import { saveState, loadState, pushHistory, logWeight, getLastWeight, savePending, getPending, clearPending } from './store.js';
+import { queueWorkoutSync } from './coach-ui.js';
 
 let currentWorkout = null;
 let workoutState   = {};
@@ -305,6 +306,7 @@ function recordSession() {
     setsDone
   });
   clearPending();
+  queueWorkoutSync(currentWorkout);
 }
 
 // ── RESET ────────────────────────────────────────────────────────────────
@@ -436,6 +438,7 @@ ${w.closing ? `<div class="closing-card">${w.closing}</div>` : ''}
 <div class="complete-banner" id="completeBanner">
   <h2>🏆 Workout Done!</h2>
   <p>Saved to your history. Rest up — you earned it.</p>
+  <p class="sync-line" id="syncLine" data-sync-status></p>
 </div>
 
 <div class="workout-actions">

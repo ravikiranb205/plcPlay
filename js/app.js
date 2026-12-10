@@ -3,6 +3,8 @@ import { loadState, getHistory, getProfile, pushHistory, getPending, clearPendin
 import { generateWorkout, fitToTime } from './generator.js';
 import { renderRegistration, wireRegistrationEvents, renderProfile, getNutrientTargets } from './profile.js';
 import { startWaterReminder, stopWaterReminder, startMealNotifications, getMealSuggestions } from './nutrition.js';
+import { initCoach } from './coach.js';
+import { wireCoachUi, renderMeals, refreshCoachSurfaces, showSettings } from './coach-ui.js';
 
 const LAST_KEY = 'fitwin_last_workout';
 
@@ -51,6 +53,9 @@ async function init() {
   setupGymButton();
   setupInstallPrompt();
   setupWaterDismiss();
+  wireCoachUi();
+  initCoach();
+  refreshCoachSurfaces();
   registerSW();
 }
 
@@ -154,9 +159,12 @@ export function showView(name) {
     renderHome();
     showIosInstallHint();
     showAndroidInstallPrompt();
+    refreshCoachSurfaces();
   }
   if (name === 'history') renderHistory();
   if (name === 'profile') renderProfileView();
+  if (name === 'meals') renderMeals();
+  if (name === 'settings') showSettings();
 }
 
 // ── HOME ─────────────────────────────────────────────────────────────────
@@ -208,7 +216,7 @@ function openWorkout(id) {
   if (!w) return;
   localStorage.setItem(LAST_KEY, id);
   startWaterReminder(15);
-  renderWorkout(w);
+  renderWorkout({ ...w, sessionPlace: 'gym' });
   showView('workout');
 }
 
@@ -266,6 +274,7 @@ function renderProfileView() {
 <div class="meal-targets-note">
   Daily targets: ${targets.calories} cal · ${targets.protein}g protein · ${targets.carbs}g carbs · ${targets.fat}g fat · ${targets.water}L water
 </div>
+<div class="profile-actions"><button type="button" class="edit-profile-btn" id="openSettingsFromProfile">Life Coach &amp; photo keys</button></div>
 <div style="height:20px"></div>`;
 
   view.innerHTML = html;
@@ -273,6 +282,7 @@ function renderProfileView() {
   document.getElementById('editProfileBtn')?.addEventListener('click', () => {
     showRegistration();
   });
+  document.getElementById('openSettingsFromProfile')?.addEventListener('click', showSettings);
 }
 
 // ── I'M AT GYM — DYNAMIC WORKOUT GENERATOR ──────────────────────────────
@@ -306,6 +316,7 @@ function setupGymButton() {
       hideGymSheet();
       localStorage.setItem(LAST_KEY, pickedWorkout.id);
       startWaterReminder(15);
+      pickedWorkout.sessionPlace = 'gym';
       renderWorkout(pickedWorkout);
       showView('workout');
     }
@@ -386,6 +397,7 @@ function setupHomeSheet() {
       const base = homeWorkouts.find(w => w.id === pickedHomeId);
       if (!base) return;
       const workout = fitHomeWorkout(base, parseInt(btn.dataset.mins));
+      workout.sessionPlace = 'home';
       hideHomeSheet();
       localStorage.setItem(LAST_KEY, workout.id);
       startWaterReminder(15);
@@ -464,6 +476,7 @@ function setupOutdoorSheet() {
       const base = outdoorWorkouts.find(w => w.id === pickedOutdoorId);
       if (!base) return;
       const workout = fitHomeWorkout(base, parseInt(btn.dataset.mins));
+      workout.sessionPlace = 'outdoor';
       hideOutdoorSheet();
       localStorage.setItem(LAST_KEY, workout.id);
       startWaterReminder(15);

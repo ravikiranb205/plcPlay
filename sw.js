@@ -11,7 +11,7 @@
    - Only caches named fitwin-* are deleted. GitHub Pages shares an origin
      across project sites, so other apps' caches are left alone.
 */
-const CACHE = 'fitwin-v24';
+const CACHE = 'fitwin-v25';
 
 const SHELL = [
   './',
@@ -25,6 +25,8 @@ const SHELL = [
   './js/generator.js',
   './js/profile.js',
   './js/nutrition.js',
+  './js/coach.js',
+  './js/coach-ui.js',
   './data/workouts.json',
   './data/home-workouts.json',
   './data/outdoor-workouts.json',

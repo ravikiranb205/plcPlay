@@ -32,9 +32,11 @@
 <div class="view" id="viewHome">
   <div class="home-header">
     <div class="home-gym-label" id="homeGymLabel">⚡ Powerhouse Gym · South Lyon</div>
-    <div class="home-title">FitWin <span class="app-version">v24</span></div>
+    <div class="home-title">FitWin <span class="app-version">v25</span></div>
     <div class="home-sub" id="homeGreeting">Pick a workout and let's go.</div>
   </div>
+  <div data-today-totals></div>
+  <p class="sync-status home-sync" data-sync-status></p>
 
   <div class="tile-stack">
     <button class="loc-tile tile-gym" id="gymBtn">
@@ -93,6 +95,9 @@
   <!-- populated by app.js / profile.js -->
 </div>
 
+<div class="view" id="viewMeals"></div>
+<div class="view" id="viewSettings"></div>
+
 <!-- ═══════════════════════════════════════════════════ -->
 <!-- BOTTOM NAV                                          -->
 <!-- ═══════════════════════════════════════════════════ -->
@@ -103,6 +108,15 @@
       <polyline points="9 22 9 12 15 12 15 22"/>
     </svg>
     Home
+  </button>
+  <button class="nav-btn" data-view="meals">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 3v7a4 4 0 0 0 4 4h0"/>
+      <path d="M8 3v18"/>
+      <path d="M14 3v7a3 3 0 0 0 3 3h0a3 3 0 0 0 3-3V3"/>
+      <path d="M17 13v8"/>
+    </svg>
+    Meals
   </button>
   <button class="nav-btn" data-view="history">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

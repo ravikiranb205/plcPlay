@@ -11,7 +11,7 @@
    - Only caches named fitwin-* are deleted. GitHub Pages shares an origin
      across project sites, so other apps' caches are left alone.
 */
-const CACHE = 'fitwin-v26';
+const CACHE = 'fitwin-v27';
 
 const SHELL = [
   './',
@@ -44,6 +44,9 @@ const SHELL = [
 
 const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap';
 
+// Kickboxing clips (images/gifs/kb-*) are omitted here so install stays small.
+// Exercise cards lazy-load them, and the image handler below caches each one
+// the first time it is shown.
 const IMAGES = [
   './images/gifs/9090-hip.gif',
   './images/gifs/arnold-press.gif',
@@ -94,19 +97,6 @@ const IMAGES = [
   './images/gifs/incline-db-press.gif',
   './images/gifs/incline-pushup.gif',
   './images/gifs/jacks-anim.gif',
-  './images/gifs/kb-bob-weave.gif',
-  './images/gifs/kb-cross.gif',
-  './images/gifs/kb-flurry.gif',
-  './images/gifs/kb-front-kick.gif',
-  './images/gifs/kb-hook.gif',
-  './images/gifs/kb-jab-cross-hook.gif',
-  './images/gifs/kb-jab-cross.gif',
-  './images/gifs/kb-jab.gif',
-  './images/gifs/kb-knee.gif',
-  './images/gifs/kb-roundhouse.gif',
-  './images/gifs/kb-shadowbox.gif',
-  './images/gifs/kb-sprawl.gif',
-  './images/gifs/kb-uppercut.gif',
   './images/gifs/lat-pulldown.gif',
   './images/gifs/lateral-raise.gif',
   './images/gifs/leg-curl.gif',

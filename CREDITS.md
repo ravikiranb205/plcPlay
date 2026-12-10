@@ -116,25 +116,25 @@ Exercises with no suitable image show their name, an emoji and the form tips ins
 | `images/gifs/worlds-greatest.gif` | [Worlds_Greatest_Stretch](https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Worlds_Greatest_Stretch) | 2-frame GIF of frames 0 and 1 |
 | `images/tile-gym.jpg` | [Barbell_Incline_Bench_Press_-_Medium_Grip](https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Incline_Bench_Press_-_Medium_Grip) | blurred, darkened crop of frame 0 |
 
-## Kickboxing stick figures — original, drawn for this app
+## Kickboxing — real people
 
-Two-frame GIFs made by `icons/generate-kickboxing-gifs.py`. No third-party art and no photos of people. The punching bag is a simple shape in the same file.
+Short loops trimmed from Pexels videos, plus three stills. Pexels License: free to use and modify, attribution not required (https://www.pexels.com/license/). Wikimedia files keep the license named on that file. Each GIF is about 300–340 px wide, 10 fps, palette-optimized. These files are not in the service-worker install list; the page lazy-loads them and the worker caches them the first time they are shown.
 
-| File | Move |
-|---|---|
-| `images/gifs/kb-jab.gif` | Jab |
-| `images/gifs/kb-cross.gif` | Cross |
-| `images/gifs/kb-jab-cross.gif` | Jab–cross |
-| `images/gifs/kb-hook.gif` | Lead hook |
-| `images/gifs/kb-uppercut.gif` | Uppercut |
-| `images/gifs/kb-front-kick.gif` | Front kick |
-| `images/gifs/kb-roundhouse.gif` | Roundhouse kick |
-| `images/gifs/kb-knee.gif` | Knee strike |
-| `images/gifs/kb-jab-cross-hook.gif` | Jab–cross–hook |
-| `images/gifs/kb-bob-weave.gif` | Bob and weave |
-| `images/gifs/kb-flurry.gif` | Bag flurry |
-| `images/gifs/kb-shadowbox.gif` | Shadowboxing |
-| `images/gifs/kb-sprawl.gif` | Sprawl |
+| File | What it shows | Source | Author | License |
+|---|---|---|---|---|
+| `images/gifs/kb-jab.gif` | Straight punch into focus mitts, 5.3–8.1 s | [Pexels 6637250](https://www.pexels.com/video/a-trainer-training-a-man-on-how-to-kickbox-6637250/) | Gustavo Fring | Pexels License |
+| `images/gifs/kb-cross.gif` | Straight punch on a heavy bag, 0–2.6 s | [Pexels 4812505](https://www.pexels.com/video/man-punching-and-kicking-the-heavy-bag-4812505/) | Ketut Subiyanto | Pexels License |
+| `images/gifs/kb-jab-cross.gif` | Combination punches on a heavy bag, 0.4–3.0 s | [Pexels 6455097](https://www.pexels.com/video/a-woman-punching-a-punching-bag-with-her-trainer-6455097/) | Julia Larson | Pexels License |
+| `images/gifs/kb-hook.gif` | Rapid punches, including a bent-arm hook, 0.3–2.9 s | [Pexels 4761429](https://www.pexels.com/video/a-man-executing-rapid-punching-exercise-4761429/) | cottonbro studio | Pexels License |
+| `images/gifs/kb-uppercut.jpg` | Uppercut landing under the chin in a bout. Scaled to 420 px. | [Wikimedia](https://commons.wikimedia.org/wiki/File:Ramses_Thimoumi_VS_Reda_Ramani_-_uppercut.jpg) | Sports check facts | CC0 |
+| `images/gifs/kb-front-kick.jpg` | Jumping front kick (mae tobi geri). Scaled to 420 px. | [Wikimedia](https://commons.wikimedia.org/wiki/File:Mae_Tobi_Geri_Sensei_Yves_Moshe_Ayache.jpg) | Yves Moshe Ayache | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `images/gifs/kb-roundhouse.jpg` | Middle kick on Thai pads. Benoît Saint Denis with coach Daniel Woirin. Scaled to 400 px. | [Wikimedia](https://commons.wikimedia.org/wiki/File:Beno%C3%AEt_Saint_Denis_middle_kick_training_with_head_coach_Daniel_Woirin_(brighter).jpg) | El Comandante | CC0 |
+| `images/gifs/kb-knee.gif` | Knee strike into a heavy bag, 8.0–11.0 s | [Pexels 4806569](https://www.pexels.com/video/a-kick-boxer-hitting-the-heavy-bag-with-his-knees-4806569/) | Ketut Subiyanto | Pexels License |
+| `images/gifs/kb-jab-cross-hook.gif` | Rapid punch combination that includes hooks, 0.2–3.2 s. Same session as the hook clip, a longer trim. | [Pexels 4761429](https://www.pexels.com/video/a-man-executing-rapid-punching-exercise-4761429/) | cottonbro studio | Pexels License |
+| `images/gifs/kb-bob-weave.gif` | Defensive duck: down and back up, 1.6–4.8 s | [Pexels 6637250](https://www.pexels.com/video/a-trainer-training-a-man-on-how-to-kickbox-6637250/) | Gustavo Fring | Pexels License |
+| `images/gifs/kb-flurry.gif` | Two men punching heavy bags, 0.4–3.6 s | [Pexels 5752383](https://www.pexels.com/video/men-hitting-punching-bags-5752383/) | Tima Miroshnichenko | Pexels License |
+| `images/gifs/kb-shadowbox.gif` | Shadowboxing in a gym, 1.0–4.2 s | [Pexels 6296644](https://www.pexels.com/video/man-shadow-boxing-6296644/) | Pavel Danilyuk | Pexels License |
+| `images/gifs/kb-sprawl.gif` | Hands to the floor and hips back, the sprawl phase of a burpee, 2.6–5.8 s | [Pexels 8858142](https://www.pexels.com/video/a-man-doing-burpees-8858142/) | Pavel Danilyuk | Pexels License |
 
 ## Drawn for this app — 18 files
 

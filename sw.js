@@ -11,7 +11,7 @@
    - Only caches named fitwin-* are deleted. GitHub Pages shares an origin
      across project sites, so other apps' caches are left alone.
 */
-const CACHE = 'fitwin-v25';
+const CACHE = 'fitwin-v26';
 
 const SHELL = [
   './',
@@ -94,6 +94,19 @@ const IMAGES = [
   './images/gifs/incline-db-press.gif',
   './images/gifs/incline-pushup.gif',
   './images/gifs/jacks-anim.gif',
+  './images/gifs/kb-bob-weave.gif',
+  './images/gifs/kb-cross.gif',
+  './images/gifs/kb-flurry.gif',
+  './images/gifs/kb-front-kick.gif',
+  './images/gifs/kb-hook.gif',
+  './images/gifs/kb-jab-cross-hook.gif',
+  './images/gifs/kb-jab-cross.gif',
+  './images/gifs/kb-jab.gif',
+  './images/gifs/kb-knee.gif',
+  './images/gifs/kb-roundhouse.gif',
+  './images/gifs/kb-shadowbox.gif',
+  './images/gifs/kb-sprawl.gif',
+  './images/gifs/kb-uppercut.gif',
   './images/gifs/lat-pulldown.gif',
   './images/gifs/lateral-raise.gif',
   './images/gifs/leg-curl.gif',

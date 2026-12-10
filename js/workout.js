@@ -327,6 +327,7 @@ function resetWorkout() {
 // Match prep item text to a demo gif. First hit wins, so keep specific
 // patterns above general ones.
 const PREP_GIFS = [
+  [/shadowbox/i,                                    './images/gifs/kb-shadowbox.gif'],
   [/treadmill|brisk walk|light jog|jog/i,          './images/gifs/st-jogging-treadmill.gif'],
   [/jump rope|rope jump/i,                          './images/gifs/st-rope-jumping.gif'],
   [/arm circle/i,                                   './images/gifs/st-arm-circles.gif'],

@@ -116,6 +116,26 @@ Exercises with no suitable image show their name, an emoji and the form tips ins
 | `images/gifs/worlds-greatest.gif` | [Worlds_Greatest_Stretch](https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Worlds_Greatest_Stretch) | 2-frame GIF of frames 0 and 1 |
 | `images/tile-gym.jpg` | [Barbell_Incline_Bench_Press_-_Medium_Grip](https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Incline_Bench_Press_-_Medium_Grip) | blurred, darkened crop of frame 0 |
 
+## Kickboxing stick figures — original, drawn for this app
+
+Two-frame GIFs made by `icons/generate-kickboxing-gifs.py`. No third-party art and no photos of people. The punching bag is a simple shape in the same file.
+
+| File | Move |
+|---|---|
+| `images/gifs/kb-jab.gif` | Jab |
+| `images/gifs/kb-cross.gif` | Cross |
+| `images/gifs/kb-jab-cross.gif` | Jab–cross |
+| `images/gifs/kb-hook.gif` | Lead hook |
+| `images/gifs/kb-uppercut.gif` | Uppercut |
+| `images/gifs/kb-front-kick.gif` | Front kick |
+| `images/gifs/kb-roundhouse.gif` | Roundhouse kick |
+| `images/gifs/kb-knee.gif` | Knee strike |
+| `images/gifs/kb-jab-cross-hook.gif` | Jab–cross–hook |
+| `images/gifs/kb-bob-weave.gif` | Bob and weave |
+| `images/gifs/kb-flurry.gif` | Bag flurry |
+| `images/gifs/kb-shadowbox.gif` | Shadowboxing |
+| `images/gifs/kb-sprawl.gif` | Sprawl |
+
 ## Drawn for this app — 18 files
 
 | File | Subject |

@@ -1449,5 +1449,642 @@
         "image": "./images/gifs/skater-hops.gif"
       }
     ]
+  },
+  {
+    "id": "home_kickboxing",
+    "type": "home_kickboxing",
+    "noWeightLog": true,
+    "title": "Bag Kickboxing",
+    "subtitle": "Punching bag · No other gear",
+    "gym": "🏠 Home Session",
+    "badges": [
+      {
+        "text": "Home Workout",
+        "type": "alert"
+      },
+      {
+        "text": "Bag rounds",
+        "type": "info"
+      }
+    ],
+    "notice": "<strong>Today's focus:</strong> Kickboxing on a punching bag. Stay in your stance, hands home between hits. Rounds are timed — snap the technique, then breathe on the rest.",
+    "stats": {
+      "exercises": 13,
+      "minutes": "~40",
+      "totalSets": 39
+    },
+    "warmup": [
+      "2 min easy shadowboxing in your stance",
+      "10 arm circles each direction",
+      "10 shoulder rolls",
+      "20 high knees to wake the legs"
+    ],
+    "cooldown": [
+      "Cross-body shoulder stretch · 30s each side",
+      "Hip flexor stretch · 30s each side",
+      "Quad stretch · 30s each side",
+      "Deep breathing · 1 min"
+    ],
+    "closing": "<strong style='color:#c0c040;'>Hands up on the way out.</strong> Shake the arms loose. The bag work counts — you don't need a gym.",
+    "exercises": [
+      {
+        "name": "Jab",
+        "emoji": "🥊",
+        "muscles": [
+          "Shoulders",
+          "Arms"
+        ],
+        "primaryMuscles": [
+          "Anterior Delt"
+        ],
+        "secondaryMuscles": [
+          "Triceps",
+          "Core"
+        ],
+        "tip": "<strong>Form:</strong> Lead hand shoots straight from the cheek to the bag and snaps back. Rear hand stays up. Don't wind up.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Shadow jab",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Same straight lead hand in the air. Snap it back to the cheek.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-jab.gif",
+        "id": 1
+      },
+      {
+        "name": "Cross",
+        "emoji": "🥊",
+        "muscles": [
+          "Chest",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Pectoralis Major"
+        ],
+        "secondaryMuscles": [
+          "Shoulders",
+          "Obliques"
+        ],
+        "tip": "<strong>Form:</strong> Rear hand turns with the hip. Pivot the back foot. Chin stays tucked behind the lead shoulder.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Shadow cross",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Turn the rear hip and pivot the back foot without a bag.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-cross.gif",
+        "id": 2
+      },
+      {
+        "name": "Jab–Cross",
+        "emoji": "🥊",
+        "muscles": [
+          "Shoulders",
+          "Chest"
+        ],
+        "primaryMuscles": [
+          "Anterior Delt"
+        ],
+        "secondaryMuscles": [
+          "Core",
+          "Triceps"
+        ],
+        "tip": "<strong>Form:</strong> Jab, then cross, without dropping either hand. A small step in on the cross. Back to guard.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Shadow jab–cross",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Two beats in the air: lead, then rear. Hands return to the cheeks.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-jab-cross.gif",
+        "id": 3
+      },
+      {
+        "name": "Hook",
+        "emoji": "🥊",
+        "muscles": [
+          "Shoulders",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Deltoid"
+        ],
+        "secondaryMuscles": [
+          "Obliques",
+          "Chest"
+        ],
+        "tip": "<strong>Form:</strong> Lead elbow stays near 90°. Turn the hip and land the knuckle side on the bag. Don't swing wide.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Shadow hook",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Same short hook in the air. Elbow up, wrist in line with the forearm.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-hook.gif",
+        "id": 4
+      },
+      {
+        "name": "Uppercut",
+        "emoji": "🥊",
+        "muscles": [
+          "Core",
+          "Shoulders"
+        ],
+        "primaryMuscles": [
+          "Biceps"
+        ],
+        "secondaryMuscles": [
+          "Deltoid",
+          "Glutes"
+        ],
+        "tip": "<strong>Form:</strong> Drive from the legs. Palm faces you as the fist travels up the middle of the bag. Don't lean back.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Shadow uppercut",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Dip slightly and rise through the punch. Other hand stays on the cheek.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-uppercut.gif",
+        "id": 5
+      },
+      {
+        "name": "Front Kick",
+        "emoji": "🥊",
+        "muscles": [
+          "Quads",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Quadriceps"
+        ],
+        "secondaryMuscles": [
+          "Hip Flexors",
+          "Core"
+        ],
+        "tip": "<strong>Form:</strong> Chamber the knee, push the ball of the foot into the bag, then pull it back. Hands stay up.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Standing knee raise",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Lift the knee and extend the foot in the air if the bag isn't there.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-front-kick.gif",
+        "id": 6
+      },
+      {
+        "name": "Roundhouse Kick",
+        "emoji": "🥊",
+        "muscles": [
+          "Glutes",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Glutes"
+        ],
+        "secondaryMuscles": [
+          "Hip Flexors",
+          "Obliques"
+        ],
+        "tip": "<strong>Form:</strong> Pivot the standing foot, turn the hip, and meet the bag with the shin. Don't lean away from the bag.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Slow chambered kick",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Turn the hip and extend the leg in the air. Put the foot down softly.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-roundhouse.gif",
+        "id": 7
+      },
+      {
+        "name": "Knee Strike",
+        "emoji": "🥊",
+        "muscles": [
+          "Core",
+          "Hip Flexors"
+        ],
+        "primaryMuscles": [
+          "Hip Flexors"
+        ],
+        "secondaryMuscles": [
+          "Core",
+          "Glutes"
+        ],
+        "tip": "<strong>Form:</strong> Hands frame the bag. Drive the knee up and in, hips forward, toes pulled back.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Standing knee drive",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Same knee drive without the bag. Stand tall on the support leg.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-knee.gif",
+        "id": 8
+      },
+      {
+        "name": "Jab–Cross–Hook",
+        "emoji": "🥊",
+        "muscles": [
+          "Shoulders",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Deltoid"
+        ],
+        "secondaryMuscles": [
+          "Chest",
+          "Obliques"
+        ],
+        "tip": "<strong>Form:</strong> Three beats, one breath. Jab, cross, lead hook. Return to guard after the hook.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Shadow 1–2–3",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Jab, cross, hook in the air. Keep the combo short and the hands home.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-jab-cross-hook.gif",
+        "id": 9
+      },
+      {
+        "name": "Bob and Weave",
+        "emoji": "🥊",
+        "muscles": [
+          "Legs",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Quadriceps"
+        ],
+        "secondaryMuscles": [
+          "Core",
+          "Neck"
+        ],
+        "tip": "<strong>Form:</strong> Bend the knees and slip under an imaginary punch, left then right. Eyes stay on the bag. Don't only fold at the waist.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Slow head movement",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Sit an inch and move the head off the center line. Hands stay up.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-bob-weave.gif",
+        "id": 10
+      },
+      {
+        "name": "Bag Flurry",
+        "emoji": "🥊",
+        "muscles": [
+          "Shoulders",
+          "Arms"
+        ],
+        "primaryMuscles": [
+          "Deltoid"
+        ],
+        "secondaryMuscles": [
+          "Core",
+          "Calves"
+        ],
+        "tip": "<strong>Form:</strong> Short fast punches. Hands touch the cheeks between hits. Stay light on the feet, then breathe.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Air flurry",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Ten quick punches in the air, then reset the stance.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-flurry.gif",
+        "id": 11
+      },
+      {
+        "name": "Shadowboxing",
+        "emoji": "🥊",
+        "muscles": [
+          "Shoulders",
+          "Core"
+        ],
+        "primaryMuscles": [
+          "Deltoid"
+        ],
+        "secondaryMuscles": [
+          "Calves",
+          "Core"
+        ],
+        "tip": "<strong>Form:</strong> Same punches in the air. Full guard, snap the hands back, and move the feet between combos.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Stance holds",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Hold the guard and take two small steps. No punches if you need a break.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-shadowbox.gif",
+        "id": 12
+      },
+      {
+        "name": "Sprawl",
+        "emoji": "🥊",
+        "muscles": [
+          "Core",
+          "Hip Flexors"
+        ],
+        "primaryMuscles": [
+          "Core"
+        ],
+        "secondaryMuscles": [
+          "Shoulders",
+          "Quads"
+        ],
+        "tip": "<strong>Form:</strong> Hands to the floor, hips shoot back, then pop up to your stance. Keep the chest up on the way down.",
+        "sets": [
+          {
+            "label": "Warm",
+            "reps": "60s easy",
+            "weight": "Bag",
+            "rest": 30,
+            "isWarm": true
+          },
+          {
+            "label": "Rd 1",
+            "reps": "90s",
+            "weight": "Bag",
+            "rest": 45
+          },
+          {
+            "label": "Rd 2",
+            "reps": "2 min",
+            "weight": "Bag",
+            "rest": 45
+          }
+        ],
+        "restSecs": 45,
+        "alt": {
+          "name": "Hip hinge to hands",
+          "sets": "Same rounds in the air · 30–45s rest",
+          "tip": "Reach the hands toward the floor and stand back up. Skip the jump.",
+          "emoji": "🥊"
+        },
+        "image": "./images/gifs/kb-sprawl.gif",
+        "id": 13
+      }
+    ]
   }
 ]

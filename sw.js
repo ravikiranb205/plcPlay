@@ -11,7 +11,7 @@
    - Only caches named fitwin-* are deleted. GitHub Pages shares an origin
      across project sites, so other apps' caches are left alone.
 */
-const CACHE = 'fitwin-v28';
+const CACHE = 'fitwin-v29';
 
 const SHELL = [
   './',
@@ -29,7 +29,6 @@ const SHELL = [
   './js/coach-ui.js',
   './data/workouts.json',
   './data/home-workouts.json',
-  './data/outdoor-workouts.json',
   './data/gym-pool.json',
   './icons/favicon-32.png',
   './icons/apple-touch-icon.png',
@@ -38,8 +37,7 @@ const SHELL = [
   './icons/icon-maskable-192.png',
   './icons/icon-maskable-512.png',
   './images/tile-gym.jpg',
-  './images/tile-home.jpg',
-  './images/tile-outdoor.jpg'
+  './images/tile-home.jpg'
 ];
 
 const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap';
@@ -163,8 +161,7 @@ const IMAGES = [
   './images/ill-sprint.jpg',
   './images/ill-walk.jpg',
   './images/tile-gym.jpg',
-  './images/tile-home.jpg',
-  './images/tile-outdoor.jpg'
+  './images/tile-home.jpg'
 ];
 
 self.addEventListener('install', event => {
